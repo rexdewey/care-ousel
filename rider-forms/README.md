@@ -1,7 +1,10 @@
-# Rider forms (originals as Rex photographs them)
+# Rider forms (originals as Rex photographed them, 2026-12-08)
 
-Not part of the live site. File every form page here the day it arrives.
+Source photos for assets on the live site (care-ousel-rider-packet.pdf). Do not delete.
 
-- medical-history-physician-release-p1.jpg (page 1 of 2), received 2026-12-08
-
-Still needed: Medical History p2; Rider/Volunteer General Medical Release; Rider/Volunteer Release of Liability; Permission to Photograph.
+- medical-history-physician-release-p1.jpg (sharp; used in the packet)
+- medical-history-physician-release-p1-retake.jpg (blurry spare)
+- medical-history-physician-release-p2.jpg
+- rider-volunteer-general-medical-release.jpg
+- rider-volunteer-release-of-liability.jpg
+- permission-to-photograph.jpg
